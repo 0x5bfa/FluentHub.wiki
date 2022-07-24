@@ -1,5 +1,3 @@
-# Build from source
-
 ## Preparation
 
 Make sure these packages are local:
